@@ -7,11 +7,11 @@ namespace SimulationCourse
         [SerializeField] private Rigidbody _body;
 
         [Header("Геометрия")]
-        [SerializeField, Min(0f)] private float _area = 8f;         
+        [SerializeField, Min(0f)] private float _area = 8f;       
 
         [Header("Профиль")]
-        [SerializeField] private float _liftSlope = 5f;            
-        [SerializeField] private float _zeroLiftAoa = -3f;
+        [SerializeField] private float _liftSlope = 5f;      
+        [SerializeField] private float _zeroLiftAoa = -3f;      
         [SerializeField] private float _stallAoa = 15f;              
         [SerializeField] private float _cd0 = 0.03f;
         [SerializeField] private float _inducedFactor = 0.06f;

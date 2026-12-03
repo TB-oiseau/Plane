@@ -60,6 +60,8 @@ namespace SimulationCourse
                 }
             }
 
+            stalled &= speed > 5f;
+
             float throttle = _controller != null ? _controller.ThrottleLevel * 100f : 0f;
             float thrustKn = _engine != null ? _engine.Thrust / 1000f : 0f;
 
